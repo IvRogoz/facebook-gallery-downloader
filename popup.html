@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Facebook Gallery Downloader</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <h1>Facebook Gallery Downloader</h1>
+      <p>Open a Facebook profile, page, album, or Photos tab before starting.</p>
+
+      <label>
+        Folder name
+        <input id="folder" value="Facebook-Gallery" spellcheck="false">
+      </label>
+
+      <label>
+        Scroll delay
+        <select id="delay">
+          <option value="700">Fast</option>
+          <option value="1200" selected>Normal</option>
+          <option value="2000">Slow</option>
+        </select>
+      </label>
+
+      <button id="start">Scan and download</button>
+      <button id="stop" class="secondary">Stop</button>
+
+      <section id="status">Ready.</section>
+      <details open>
+        <summary>Debug log</summary>
+        <pre id="debug">No debug entries.</pre>
+        <div class="buttons">
+          <button id="copy-debug" class="secondary">Copy debug</button>
+          <button id="save-debug" class="secondary">Save debug JSON</button>
+          <button id="clear-debug" class="danger">Clear debug</button>
+        </div>
+      </details>
+      <small>Keep the Facebook gallery tab open while scanning.</small>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
